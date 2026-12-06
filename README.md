@@ -7,7 +7,7 @@ It includes a dark, animated gaming-style landing page and a hidden **"My Love"*
 - ❤️ "My Love" button → password popup → private page → **3 confirmations** → animated reveal
 - 🔒 The private details are only sent by the server after the password **and** all 3 confirmations
 - ⚡ Zero dependencies — just Node.js
-- 🌐 Runs on a port you choose, ready for a Cloudflare Tunnel (or any reverse proxy)
+- 🌐 Runs on **Cloudflare Pages** (no server) or on your own VPS with a port of your choice
 
 ---
 
@@ -48,6 +48,33 @@ Skip the question by passing the port yourself:
 ```bash
 LG_PORT=3000 sudo -E bash <(curl -fsSL https://raw.githubusercontent.com/atifqmi-max/lasharigamer/main/install.sh)
 ```
+
+---
+
+## ☁️ Deploy on Cloudflare Pages (no VPS needed)
+
+Cloudflare Pages is static hosting, so the password and the 3 confirmations run as **Pages Functions** (the `functions/` folder). They are picked up automatically.
+
+**Build settings** (Workers & Pages → your project → Settings → Builds):
+
+| Setting | Value |
+| --- | --- |
+| Framework preset | `None` |
+| Build command | _(leave empty)_ |
+| Build output directory | `public` |
+
+Push to GitHub and Pages redeploys by itself. Nothing else is required.
+
+**Recommended (Settings → Variables and Secrets → add as _Secret_):**
+
+| Name | Why |
+| --- | --- |
+| `LOVE_PASSWORD` | Your own password for the private page (default is set in code) |
+| `SESSION_SECRET` | Any long random text; signs the login cookie so it cannot be forged |
+
+**Optional brute-force limit:** create a KV namespace, bind it to the project with the variable name `LG_KV`, and the popup will lock after 5 wrong tries per 10 minutes. Without it, add a Cloudflare **Rate limiting rule** for `/api/unlock` (Security → WAF).
+
+> On Pages the session is a signed cookie instead of server memory. The private page (`views/love.html`) and details (`data/love.json`) are bundled inside the functions, so they are never public files.
 
 ---
 
@@ -128,10 +155,16 @@ lasharigamer/
 │   └── love.json       # private details (served only after the 3 confirmations)
 ├── views/
 │   └── love.html       # private page (served only after the password)
+├── functions/          # Cloudflare Pages Functions (same API as server.js)
+│   ├── _shared.js
+│   ├── love.js
+│   └── api/            # unlock · confirm · reveal · cancel · logout
 └── public/             # public website files
     ├── index.html
     ├── style.css
     ├── script.js
+    ├── _routes.json    # runs functions only for /api/* and /love
+    ├── _headers
     ├── modal.css
     ├── lock.js         # password popup
     ├── love.css
