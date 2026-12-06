@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lashari Gamer — Minecraft &amp; VPS Hosting / Web Development</title>
+<meta name="description" content="Lashari Gamer — Minecraft Hosting, VPS Hosting &amp; Web Development from Pakistan.">
+
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@500;700;900&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="modal.css">
+</head>
+<body>
+
+<!-- ambient pixel canvas -->
+<canvas id="pixel-field"></canvas>
+<div class="scanlines"></div>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <img src="logo.webp" alt="Lashari Gamer logo" class="brand-logo">
+      <span class="brand-text">
+        <span class="brand-main">LASHARI<span class="accent">GAMER</span></span>
+        <span class="brand-sub">[ HOSTING &amp; DEV STUDIO ]</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#servers">Connect</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="love-btn" id="love-open" type="button" aria-haspopup="dialog" aria-controls="love-modal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.2 3.9 13.3C1.2 10.6 1.4 6.3 4.3 4.3c2.2-1.5 5-.9 6.7 1l1 1.2 1-1.2c1.7-1.9 4.5-2.5 6.7-1 2.9 2 3.1 6.3.4 9Z"/></svg>
+      <span>My Love</span>
+    </button>
+
+    <a href="https://discord.gg/XMknNeNrX3" target="_blank" rel="noopener" class="btn btn-ghost nav-cta">Join Discord</a>
+    <button class="burger" id="burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-grid">
+
+    <div class="hero-copy">
+      <p class="eyebrow">// PAKISTAN&nbsp;&middot;&nbsp;INDEPENDENT&nbsp;HOSTING&nbsp;&amp;&nbsp;DEV&nbsp;STUDIO</p>
+      <h1 class="hero-title">
+        <span class="line">SPAWNING</span>
+        <span class="line accent-text">RELIABLE SERVERS</span>
+        <span class="line">SINCE DAY ONE</span>
+      </h1>
+      <p class="hero-desc">
+        I'm <strong>Lashari</strong> — a Minecraft &amp; VPS Hosting developer and Web Developer
+        based in Pakistan. I build the infrastructure gamers trust and the websites
+        that show it off, from bare metal to browser.
+      </p>
+
+      <div class="hero-actions">
+        <a href="https://discord.gg/XMknNeNrX3" target="_blank" rel="noopener" class="btn btn-primary">
+          <span>Join the Community</span>
+        </a>
+        <a href="https://www.youtube.com/@lasharigamerofficial" target="_blank" rel="noopener" class="btn btn-outline">
+          <span>Watch on YouTube</span>
+        </a>
+      </div>
+
+      <div class="hero-tags">
+        <span class="tag">Minecraft Hosting</span>
+        <span class="tag">VPS Hosting</span>
+        <span class="tag">Web Development</span>
+      </div>
+    </div>
+
+    <div class="hero-panel">
+      <div class="terminal">
+        <div class="terminal-head">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="terminal-title">lasharigamer@node-01:~</span>
+        </div>
+        <div class="terminal-body" id="terminal-body"></div>
+      </div>
+
+      <div class="portrait-frame">
+        <img src="logo.webp" alt="Lashari Gamer" class="portrait-img">
+        <span class="corner tl"></span><span class="corner tr"></span>
+        <span class="corner bl"></span><span class="corner br"></span>
+      </div>
+    </div>
+
+  </div>
+  <div class="scroll-cue"><span></span>SCROLL</div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="section-head">
+    <p class="eyebrow">// WHO'S RUNNING THE SERVER</p>
+    <h2>About Lashari</h2>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-text">
+      <p>
+        I'm a Minecraft Hosting &amp; VPS Hosting developer, and a Web Developer,
+        writing code and configuring servers from Pakistan. What started as
+        hosting a couple of Minecraft worlds for friends turned into building
+        stable, low-latency infrastructure — and the websites, dashboards and
+        Discord bots that sit on top of it.
+      </p>
+      <p>
+        Every project I ship shares the same rule: it has to survive real
+        players, real traffic, and real deadlines. No half-finished plugins,
+        no downtime nobody explains.
+      </p>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-card">
+        <span class="stat-num" data-count="99">0</span><span class="stat-suffix">%</span>
+        <span class="stat-label">Uptime Target</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-count="24">0</span><span class="stat-suffix">/7</span>
+        <span class="stat-label">Server Monitoring</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-count="3">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Core Services</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num" data-count="1">0</span><span class="stat-suffix">🇵🇰</span>
+        <span class="stat-label">Based in Pakistan</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services">
+  <div class="section-head">
+    <p class="eyebrow">// WHAT I BUILD</p>
+    <h2>Services</h2>
+  </div>
+
+  <div class="services-grid">
+
+    <article class="service-card">
+      <div class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M3 3h18v6H3V3Zm0 12h18v6H3v-6Zm2-9h2v2H5V6Zm0 12h2v2H5v-2Z"/></svg>
+      </div>
+      <h3>Minecraft Hosting</h3>
+      <p>Tuned, monitored Minecraft servers — Survival, SMP, or modded — built to
+      stay online while your community grows, with backups you can actually rely on.</p>
+      <ul class="service-list">
+        <li>Low-latency, tuned server jars</li>
+        <li>Plugin &amp; mod configuration</li>
+        <li>Automated backups &amp; restarts</li>
+      </ul>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16v4H4V4Zm0 6h16v4H4v-4Zm0 6h16v4H4v-4Zm2-15h.01M6 11h.01M6 17h.01" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <h3>VPS Hosting</h3>
+      <p>Root-access virtual servers for bots, panels, and side projects — set up,
+      secured, and handed to you ready to deploy.</p>
+      <ul class="service-list">
+        <li>Full root / SSH access</li>
+        <li>Firewall &amp; security hardening</li>
+        <li>Deployment &amp; panel setup</li>
+      </ul>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M8 3 4 12l4 9M16 3l4 9-4 9M13 3l-2 18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3>Web Development</h3>
+      <p>Portfolios, hosting panels, and Discord-connected sites — coded clean,
+      styled sharp, and built to load fast on any device.</p>
+      <ul class="service-list">
+        <li>Custom portfolio &amp; business sites</li>
+        <li>Hosting / gaming panel UIs</li>
+        <li>Discord &amp; API integrations</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== CONNECT / SOCIAL "SERVER LIST" ===== -->
+<section class="servers" id="servers">
+  <div class="section-head">
+    <p class="eyebrow">// MULTIPLAYER &mdash; JOIN A SERVER</p>
+    <h2>Connect With Me</h2>
+    <p class="section-sub">Pick a platform below — just like adding a server to your Minecraft list.</p>
+  </div>
+
+  <div class="server-list">
+
+    <a class="server-row" href="https://www.youtube.com/@lasharigamerofficial" target="_blank" rel="noopener">
+      <img src="logo.webp" alt="" class="server-icon">
+      <div class="server-info">
+        <span class="server-name">Lashari Gamer <span class="badge">YOUTUBE</span></span>
+        <span class="server-motd">Gameplay, hosting tutorials &amp; dev devlogs.</span>
+      </div>
+      <span class="ping"><i></i><i></i><i></i><i></i></span>
+      <span class="server-join">Watch »</span>
+    </a>
+
+    <a class="server-row" href="https://www.instagram.com/lasharigamerofficial/" target="_blank" rel="noopener">
+      <img src="logo.webp" alt="" class="server-icon">
+      <div class="server-info">
+        <span class="server-name">lasharigamerofficial <span class="badge">INSTAGRAM</span></span>
+        <span class="server-motd">Behind-the-scenes, clips &amp; updates.</span>
+      </div>
+      <span class="ping"><i></i><i></i><i></i><i></i></span>
+      <span class="server-join">Follow »</span>
+    </a>
+
+    <a class="server-row" href="https://discord.gg/XMknNeNrX3" target="_blank" rel="noopener">
+      <img src="logo.webp" alt="" class="server-icon">
+      <div class="server-info">
+        <span class="server-name">Lashari Gamer Community <span class="badge">DISCORD</span></span>
+        <span class="server-motd">Main server — chat, updates &amp; support.</span>
+      </div>
+      <span class="ping"><i></i><i></i><i></i><i></i></span>
+      <span class="server-join">Join »</span>
+    </a>
+
+    <a class="server-row" href="https://discord.gg/wf9NVXa3xF" target="_blank" rel="noopener">
+      <img src="logo.webp" alt="" class="server-icon">
+      <div class="server-info">
+        <span class="server-name">Lashari Hosting Support <span class="badge">DISCORD</span></span>
+        <span class="server-motd">Minecraft &amp; VPS hosting help desk.</span>
+      </div>
+      <span class="ping"><i></i><i></i><i></i><i></i></span>
+      <span class="server-join">Join »</span>
+    </a>
+
+    <a class="server-row" href="https://github.com/atifqmi-max" target="_blank" rel="noopener">
+      <img src="logo.webp" alt="" class="server-icon">
+      <div class="server-info">
+        <span class="server-name">atifqmi-max <span class="badge">GITHUB</span></span>
+        <span class="server-motd">Code, configs &amp; open-source drops.</span>
+      </div>
+      <span class="ping"><i></i><i></i><i></i><i></i></span>
+      <span class="server-join">View »</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- ===== CONTACT / CTA ===== -->
+<section class="cta-final" id="contact">
+  <div class="cta-box">
+    <p class="eyebrow">// READY PLAYER ONE</p>
+    <h2>Need Hosting, or a Site That Doesn't Lag?</h2>
+    <p>Jump into the Discord — that's where servers get set up and projects get scoped.</p>
+    <div class="hero-actions center">
+      <a href="https://discord.gg/wf9NVXa3xF" target="_blank" rel="noopener" class="btn btn-primary">Get Hosting Support</a>
+      <a href="https://discord.gg/XMknNeNrX3" target="_blank" rel="noopener" class="btn btn-outline">Join Community</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="#top" class="brand small">
+      <img src="logo.webp" alt="Lashari Gamer logo" class="brand-logo">
+      <span class="brand-main">LASHARI<span class="accent">GAMER</span></span>
+    </a>
+
+    <div class="footer-links">
+      <a href="https://www.youtube.com/@lasharigamerofficial" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.instagram.com/lasharigamerofficial/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://discord.gg/XMknNeNrX3" target="_blank" rel="noopener">Discord</a>
+      <a href="https://discord.gg/wf9NVXa3xF" target="_blank" rel="noopener">Hosting Support</a>
+      <a href="https://github.com/atifqmi-max" target="_blank" rel="noopener">GitHub</a>
+    </div>
+
+    <p class="footer-note">© <span id="year"></span> Lashari Gamer — Minecraft Hosting · VPS Hosting · Web Development · Pakistan.</p>
+  </div>
+</footer>
+
+<!-- ===== PRIVATE ZONE (password popup) ===== -->
+<div class="modal" id="love-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="love-modal-title">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" id="lock-card">
+    <button class="modal-x" type="button" data-close aria-label="Close">&times;</button>
+    <div class="lock-heart" id="lock-heart">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.2 3.9 13.3C1.2 10.6 1.4 6.3 4.3 4.3c2.2-1.5 5-.9 6.7 1l1 1.2 1-1.2c1.7-1.9 4.5-2.5 6.7-1 2.9 2 3.1 6.3.4 9Z"/></svg>
+    </div>
+    <h3 id="love-modal-title">Private Zone</h3>
+    <p>Enter the secret password to continue.</p>
+
+    <div class="pass-field">
+      <input type="password" id="love-pass" inputmode="numeric" autocomplete="off" spellcheck="false" maxlength="32" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;" aria-label="Password">
+      <button class="pass-toggle" id="pass-toggle" type="button" aria-label="Show password">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+      </button>
+    </div>
+    <p class="pass-msg" id="pass-msg" role="status" aria-live="polite"></p>
+
+    <button class="btn btn-love" id="pass-submit" type="button">Unlock</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="lock.js"></script>
+</body>
+</html>
