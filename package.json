@@ -1,9 +1,0 @@
-{
-  "name": "lasharigamer",
-  "version": "1.0.0",
-  "description": "Lashari Gamer portfolio website with a private, password-protected page.",
-  "main": "server.js",
-  "private": true,
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" }
-}
