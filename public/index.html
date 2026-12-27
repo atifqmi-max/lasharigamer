@@ -73,6 +73,24 @@ footer{padding:34px 0 44px;color:var(--mut);text-align:center;font-size:14px;bor
 .m-who{display:flex;align-items:center;gap:11px;margin-top:12px}
 .m-who b{display:block}.m-who span{color:#cbd5e1;font-size:13px;display:block}
 @media(max-width:640px){.m-card{width:280px}}
+
+#services .card{position:relative;overflow:hidden;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03))}
+#services .card::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.14) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s ease;pointer-events:none}
+#services .card:hover{transform:translateY(-8px);border-color:rgba(34,197,94,.55);box-shadow:0 22px 44px rgba(0,0,0,.45),0 0 0 1px rgba(34,197,94,.25),0 12px 34px rgba(34,197,94,.16)}
+#services .card:hover::before{transform:translateX(120%)}
+#services .icon{display:inline-grid;place-items:center;width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,rgba(34,197,94,.22),rgba(56,189,248,.22));border:1px solid var(--line);animation:floaty 3.4s ease-in-out infinite}
+#services .card:nth-child(2) .icon{animation-delay:.5s}#services .card:nth-child(3) .icon{animation-delay:1s}#services .card:nth-child(4) .icon{animation-delay:1.5s}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+#services .card li::marker{color:var(--acc)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:8px}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;overflow:hidden}
+.step b.num{font-size:44px;font-weight:900;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;display:block;line-height:1}
+.step h3{margin:10px 0 6px}.step p{color:var(--mut);font-size:14.5px}
+.step::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:linear-gradient(90deg,var(--acc),var(--acc2));transform:scaleX(0);transform-origin:left;transition:transform .6s ease}
+.step:hover::after{transform:scaleX(1)}
+@media(prefers-reduced-motion:reduce){#services .icon{animation:none}.reveal{opacity:1;transform:none}}
 @media(max-width:640px){.hero{padding:44px 0 34px}.navlinks{gap:14px;font-size:14px}}
 </style>
 </head>
@@ -81,7 +99,7 @@ footer{padding:34px 0 44px;color:var(--mut);text-align:center;font-size:14px;bor
 <nav>
   <div class="logo">Lashari<span>Gamer</span> Studio</div>
   <div class="navlinks">
-    <a href="#services">Services</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+    <a href="#services">Services</a><a href="#process">Process</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
     <a href="#about">About</a><a href="#contact">Contact</a>
     <a href="https://github.com/atifqmi-max" target="_blank" rel="noopener">GitHub</a>
   </div>
@@ -112,18 +130,30 @@ footer{padding:34px 0 44px;color:var(--mut);text-align:center;font-size:14px;bor
   <div class="kicker">// WHAT WE DO</div><h2>Services</h2>
   <p class="sub">Everything your business or community needs online — designed, built and delivered ready to use.</p>
   <div class="grid">
-    <div class="card"><div class="icon">🌐</div><h3>Web Development</h3>
+    <div class="card reveal"><div class="icon">🌐</div><h3>Web Development</h3>
       <p>Fast, modern websites and web apps that look sharp on every device.</p>
       <ul><li>Business &amp; portfolio websites</li><li>Web apps &amp; admin panels</li><li>Dashboards &amp; reports</li><li>Hosting &amp; deployment setup</li></ul></div>
-    <div class="card"><div class="icon">🤖</div><h3>Discord Bot Development</h3>
+    <div class="card reveal"><div class="icon">🤖</div><h3>Discord Bot Development</h3>
       <p>Custom Discord bots that run your community while you sleep.</p>
       <ul><li>Moderation &amp; welcome systems</li><li>Economy, levels &amp; games</li><li>Tickets &amp; support systems</li><li>API &amp; website integrations</li></ul></div>
-    <div class="card"><div class="icon">🛒</div><h3>POS &amp; Business Systems</h3>
+    <div class="card reveal"><div class="icon">🛒</div><h3>POS &amp; Business Systems</h3>
       <p>Complete shop systems — billing, stock, staff and reports in one panel.</p>
       <ul><li>Point of Sale (POS) systems</li><li>Inventory &amp; customer credit (udhaar)</li><li>Staff roles &amp; activity history</li><li>Sales reports &amp; exports</li></ul></div>
-    <div class="card"><div class="icon">⚙️</div><h3>Custom Software &amp; Tools</h3>
+    <div class="card reveal"><div class="icon">⚙️</div><h3>Custom Software &amp; Tools</h3>
       <p>Automation and tools built exactly for your workflow.</p>
       <ul><li>Python automation &amp; scripts</li><li>C++ tools &amp; utilities</li><li>API integrations</li><li>Hosting, VPS &amp; server setup</li></ul></div>
+  </div>
+</section>
+
+
+<section id="process">
+  <div class="kicker">// HOW WE WORK</div><h2>From idea to live product</h2>
+  <p class="sub">A simple, clear process — you always know what is happening with your project.</p>
+  <div class="process">
+    <div class="step reveal"><b class="num">01</b><h3>Chat on WhatsApp</h3><p>Tell us your idea. We discuss features, price and timeline — no confusion, everything clear.</p></div>
+    <div class="step reveal"><b class="num">02</b><h3>Design &amp; Build</h3><p>We design and develop your website, bot or system with regular updates for you.</p></div>
+    <div class="step reveal"><b class="num">03</b><h3>Test Together</h3><p>You test everything yourself. We fix and polish until it feels exactly right.</p></div>
+    <div class="step reveal"><b class="num">04</b><h3>Launch &amp; Support</h3><p>Your project goes live, and we stay available for support and future upgrades.</p></div>
   </div>
 </section>
 
@@ -190,5 +220,9 @@ footer{padding:34px 0 44px;color:var(--mut);text-align:center;font-size:14px;bor
 </footer>
 </div>
 <a class="wa-float" href="#contact" target="_blank" rel="noopener">💬 WhatsApp</a>
+<script>
+const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),i*90);io.unobserve(e.target);}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
