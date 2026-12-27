@@ -111,6 +111,33 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 .card,.step,.contact{background:rgba(255,255,255,.055);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 #services .card{background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.035))}
 @media(prefers-reduced-motion:reduce){body::before{animation:none}}
+
+/* Full-site animation layer */
+#particles{position:fixed;inset:0;z-index:-1;pointer-events:none}
+nav{position:sticky;top:12px;z-index:40;background:rgba(10,15,26,.55);border:1px solid var(--line);border-radius:16px;padding:14px 18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.hero{position:relative}
+.hero::before{content:"";position:absolute;left:50%;top:-40px;width:min(880px,95vw);height:460px;transform:translateX(-50%);z-index:-1;border-radius:50%;
+ background:radial-gradient(closest-side,rgba(34,197,94,.38),rgba(56,189,248,.22) 55%,transparent 75%);filter:blur(28px);animation:heroPulse 6s ease-in-out infinite}
+@keyframes heroPulse{0%,100%{opacity:.75;transform:translateX(-50%) scale(1)}50%{opacity:1;transform:translateX(-50%) scale(1.09)}}
+h1 .grad{background-size:220% auto;animation:gradMove 5s linear infinite}
+@keyframes gradMove{to{background-position:220% center}}
+.typing{font-weight:800;font-size:clamp(17px,2.6vw,22px);min-height:32px;margin:-6px 0 18px}
+.typing .word{color:var(--acc)}
+.typing::after{content:"▌";color:var(--acc2);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.btn{position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(34,197,94,.28)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-130%);transition:transform .7s ease}
+.btn:hover::after{transform:translateX(130%)}
+.chip{transition:transform .25s ease,border-color .25s ease,background .25s ease;cursor:default}
+.chip:hover{transform:translateY(-4px) scale(1.05);border-color:rgba(34,197,94,.6);background:rgba(34,197,94,.14)}
+.card,.step{transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+.card:hover,.step:hover{transform:translateY(-6px);border-color:rgba(56,189,248,.5);box-shadow:0 18px 38px rgba(0,0,0,.4)}
+.wa-float{animation:waBounce 2.6s ease-in-out infinite}
+@keyframes waBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.badge{animation:floaty 4s ease-in-out infinite}
+section h2{background:linear-gradient(90deg,#fff,#cbd5e1);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(prefers-reduced-motion:reduce){.hero::before,.wa-float,.badge,h1 .grad{animation:none}}
 @media(max-width:640px){.hero{padding:44px 0 34px}.navlinks{gap:14px;font-size:14px}}
 </style>
 </head>
@@ -128,6 +155,7 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 <header class="hero">
   <span class="badge">DEVELOPMENT AGENCY · PAKISTAN · WORKING WORLDWIDE</span>
   <h1>We build websites, bots<br>and <span class="grad">software that works.</span></h1>
+  <div class="typing">We craft <span class="word" id="typeWord">Websites</span></div>
   <p>Lashari Gamer Studio is the development agency of <b>Muhammad Atif</b> — a web developer and Discord bot developer. We design and build websites, web apps, POS systems, dashboards, panels and custom tools for businesses and communities.</p>
   <div class="cta">
     <a class="btn" href="#contact" target="_blank" rel="noopener">💬 Start a project on WhatsApp</a>
@@ -192,16 +220,16 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   <div class="kicker">// OUR WORK</div><h2>Featured projects</h2>
   <p class="sub">Real products, live on the internet — open them and try them yourself.</p>
   <div class="grid">
-    <div class="card proj"><span class="tag">POS SYSTEM · WEB APP</span><h3>ShopPanel POS</h3>
+    <div class="card proj reveal"><span class="tag">POS SYSTEM · WEB APP</span><h3>ShopPanel POS</h3>
       <p>A complete multi-shop Point of Sale platform: shopkeeper panels, staff roles, billing, udhaar khata, inventory, expiry alerts, supplier purchases and reports.</p>
       <a class="link" href="https://shoppanel-pos.pages.dev/" target="_blank" rel="noopener">Open live project →</a></div>
-    <div class="card proj"><span class="tag">AGENCY WEBSITE</span><h3>Lashari Gamer Studio</h3>
+    <div class="card proj reveal"><span class="tag">AGENCY WEBSITE</span><h3>Lashari Gamer Studio</h3>
       <p>Our own agency website — services, skills, projects and direct WhatsApp contact in one fast page.</p>
       <a class="link" href="https://lasharigamer.com/" target="_blank" rel="noopener">lasharigamer.com →</a></div>
-    <div class="card proj"><span class="tag">DISCORD BOTS</span><h3>Custom Discord Bots</h3>
+    <div class="card proj reveal"><span class="tag">DISCORD BOTS</span><h3>Custom Discord Bots</h3>
       <p>Moderation, economy, ticket and automation bots for gaming and community servers, connected with websites and APIs.</p>
       <a class="link" href="#contact" target="_blank" rel="noopener">Order your bot →</a></div>
-    <div class="card proj"><span class="tag">OPEN SOURCE</span><h3>GitHub — atifqmi-max</h3>
+    <div class="card proj reveal"><span class="tag">OPEN SOURCE</span><h3>GitHub — atifqmi-max</h3>
       <p>Code, experiments and tools. Follow the work and see how we build.</p>
       <a class="link" href="https://github.com/atifqmi-max" target="_blank" rel="noopener">github.com/atifqmi-max →</a></div>
   </div>
@@ -211,10 +239,10 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   <div class="kicker">// ABOUT THE AGENCY</div><h2>Run by Muhammad Atif</h2>
   <p class="sub">Lashari Gamer Studio is led by Muhammad Atif, a developer from Pakistan working across web development, Discord bots and custom software. Every project follows one rule: it has to work in the real world — real users, real traffic, real deadlines. Clear communication, honest timelines and support after delivery.</p>
   <div class="stats">
-    <div class="card stat"><b>Web + Bots</b><span>Core services</span></div>
-    <div class="card stat"><b>5+</b><span>Languages &amp; stacks</span></div>
-    <div class="card stat"><b>24/7</b><span>WhatsApp contact</span></div>
-    <div class="card stat"><b>🇵🇰 Pakistan</b><span>Working worldwide</span></div>
+    <div class="card stat reveal"><b>Web + Bots</b><span>Core services</span></div>
+    <div class="card stat reveal"><b>5+</b><span>Languages &amp; stacks</span></div>
+    <div class="card stat reveal"><b>24/7</b><span>WhatsApp contact</span></div>
+    <div class="card stat reveal"><b>🇵🇰 Pakistan</b><span>Working worldwide</span></div>
   </div>
 </section>
 
@@ -243,6 +271,18 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 <script>
 const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),i*90);io.unobserve(e.target);}}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+<canvas id="particles"></canvas>
+<script>
+(function(){const c=document.getElementById('particles'),x=c.getContext('2d');let w,h,ps=[];
+function size(){w=c.width=innerWidth;h=c.height=innerHeight;ps=Array.from({length:Math.min(70,w/16)},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2+0.6,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,c:Math.random()<.5?'34,197,94':'56,189,248'}));}
+size();addEventListener('resize',size);
+(function tick(){x.clearRect(0,0,w,h);for(const p of ps){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle='rgba('+p.c+',.55)';x.fill();}requestAnimationFrame(tick);})();})();
+(function(){const words=['Websites','Discord Bots','POS Systems','Dashboards','Web Apps','Custom Software'];const el=document.getElementById('typeWord');let wi=0,ci=words[0].length,del=false;
+function step(){const word=words[wi];el.textContent=word.slice(0,ci);
+ if(!del){if(ci<word.length){ci++;return setTimeout(step,85);}del=true;return setTimeout(step,1500);}
+ if(ci>0){ci--;return setTimeout(step,42);}del=false;wi=(wi+1)%words.length;return setTimeout(step,260);}
+setTimeout(step,1500);})();
 </script>
 </body>
 </html>
