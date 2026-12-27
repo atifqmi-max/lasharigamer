@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lashari Gamer Studio — Web, Discord Bot & Software Development Agency</title>
-<meta name="description" content="Lashari Gamer Studio is a development agency by Muhammad Atif: websites, web apps, POS systems, dashboards, Discord bots and custom software in JavaScript, Python, HTML, CSS and C++.">
+<title>LashariGamer — Web, Discord Bot & Software Development Agency</title>
+<meta name="description" content="LashariGamer is a development agency by Muhammad Atif: websites, web apps, POS systems, dashboards, Discord bots and custom software in JavaScript, Python, HTML, CSS and C++.">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--bg:#070b14;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--txt:#f1f5f9;--mut:#94a3b8;--acc:#22c55e;--acc2:#38bdf8}
@@ -148,14 +148,32 @@ body::before{background:
 .proj .card-img{height:140px}
 .about-img{width:100%;height:260px;object-fit:cover;border-radius:20px;border:1px solid rgba(255,255,255,.18);margin-bottom:22px;display:block}
 .hero-img{width:min(920px,100%);height:300px;object-fit:cover;border-radius:22px;border:1px solid rgba(255,255,255,.2);margin:34px auto 0;display:block;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+
+/* Animated WhatsApp button */
+.wa-float{display:flex;align-items:center;gap:9px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;padding:15px 22px;font-size:16px;box-shadow:0 14px 34px rgba(37,211,102,.45)}
+.wa-float::before,.wa-float::after{content:"";position:absolute;inset:0;border-radius:999px;border:2px solid rgba(37,211,102,.75);animation:waRing 2.2s ease-out infinite;pointer-events:none}
+.wa-float::after{animation-delay:1.1s}
+@keyframes waRing{from{transform:scale(1);opacity:.9}to{transform:scale(1.28,1.55);opacity:0}}
+.wa-float .wa-ico{display:inline-block;font-size:20px;animation:waWiggle 2.2s ease-in-out infinite}
+@keyframes waWiggle{0%,100%{transform:rotate(0)}8%{transform:rotate(-14deg)}16%{transform:rotate(12deg)}24%{transform:rotate(-8deg)}32%{transform:rotate(0)}}
+.wa-float:hover{transform:translateY(-4px) scale(1.05)}
 @media(max-width:640px){.hero-img{height:190px}.card-img{height:120px}}
+
+/* Animated WhatsApp button */
+.wa-float{display:flex;align-items:center;gap:9px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;padding:15px 22px;font-size:16px;box-shadow:0 14px 34px rgba(37,211,102,.45)}
+.wa-float::before,.wa-float::after{content:"";position:absolute;inset:0;border-radius:999px;border:2px solid rgba(37,211,102,.75);animation:waRing 2.2s ease-out infinite;pointer-events:none}
+.wa-float::after{animation-delay:1.1s}
+@keyframes waRing{from{transform:scale(1);opacity:.9}to{transform:scale(1.28,1.55);opacity:0}}
+.wa-float .wa-ico{display:inline-block;font-size:20px;animation:waWiggle 2.2s ease-in-out infinite}
+@keyframes waWiggle{0%,100%{transform:rotate(0)}8%{transform:rotate(-14deg)}16%{transform:rotate(12deg)}24%{transform:rotate(-8deg)}32%{transform:rotate(0)}}
+.wa-float:hover{transform:translateY(-4px) scale(1.05)}
 @media(max-width:640px){.hero{padding:44px 0 34px}.navlinks{gap:14px;font-size:14px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav>
-  <div class="logo">Lashari<span>Gamer</span> Studio</div>
+  <div class="logo">Lashari<span>Gamer</span></div>
   <div class="navlinks">
     <a href="#services">Services</a><a href="#process">Process</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
     <a href="#about">About</a><a href="#contact">Contact</a>
@@ -167,12 +185,12 @@ body::before{background:
   <span class="badge">DEVELOPMENT AGENCY · PAKISTAN · WORKING WORLDWIDE</span>
   <h1>We build websites, bots<br>and <span class="grad">software that works.</span></h1>
   <div class="typing">We craft <span class="word" id="typeWord">Websites</span></div>
-  <p>Lashari Gamer Studio is the development agency of <b>Muhammad Atif</b> — a web developer and Discord bot developer. We design and build websites, web apps, POS systems, dashboards, panels and custom tools for businesses and communities.</p>
+  <p>LashariGamer is the development agency of <b>Muhammad Atif</b> — a web developer and Discord bot developer. We design and build websites, web apps, POS systems, dashboards, panels and custom tools for businesses and communities.</p>
   <div class="cta">
     <a class="btn" href="#contact" target="_blank" rel="noopener">💬 Start a project on WhatsApp</a>
     <a class="btn ghost" href="#projects">See our work</a>
   </div>
-<img class="hero-img" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1600&auto=format&fit=crop" alt="Lashari Gamer Studio team at work">
+<img class="hero-img" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1600&auto=format&fit=crop" alt="LashariGamer team at work">
 </header>
 
 
@@ -181,9 +199,9 @@ body::before{background:
 <section class="rev-marquee" aria-label="Client reviews">
   <div class="rev-head"><span class="live-dot"></span> LIVE CLIENT REVIEWS</div>
   <h2>Rated <span style="color:var(--acc)">Excellent</span> ★★★★★</h2>
-  <p class="sub">Rated excellent by the shop owners, communities and businesses working with Lashari Gamer Studio every day.</p>
+  <p class="sub">Rated excellent by the shop owners, communities and businesses working with LashariGamer every day.</p>
   <div class="drag-hint">REVIEWS KEEP ROLLING ← →</div>
-  <div class="marquee"><div class="marquee-track"><div class="m-card"><p>“My shop billing, stock and udhaar khata are all in one panel now. Sales are faster and I can see profit and cash clearly every day. Best POS work I have seen.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">KK</div><div><b>Khalil Khan</b><span>Shop Owner — ShopPanel POS</span></div></div></div><div class="m-card"><p>“The Discord bot runs my whole server — moderation, tickets and levels. Clean code, fast delivery and support whenever I message. Highly recommended.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">R</div><div><b>Rafay</b><span>Discord Community Owner</span></div></div></div><div class="m-card"><p>“My business website looks premium on mobile and loads super fast. Customers now contact me directly on WhatsApp from the site. Worth every rupee.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">T</div><div><b>Tufail</b><span>Business Website Client</span></div></div></div><div class="m-card"><p>“Dashboard, staff roles and reports are exactly what our store needed. Muhammad Atif understood the work quickly and delivered before the deadline.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">ZK</div><div><b>Zia Khan</b><span>Store Manager</span></div></div></div><div class="m-card"><p>“Got a custom bot plus a server website. Everything is connected, stable and easy to manage. This agency knows gaming communities inside out.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">AR</div><div><b>Ahmed Raza</b><span>Gaming Server Owner</span></div></div></div><div class="m-card"><p>“Professional communication from day one. The web app was delivered clean, tested and ready to use. I will definitely work with Lashari Gamer Studio again.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">UT</div><div><b>Usman Tariq</b><span>E-commerce Seller</span></div></div></div><div class="m-card"><p>“My shop billing, stock and udhaar khata are all in one panel now. Sales are faster and I can see profit and cash clearly every day. Best POS work I have seen.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">KK</div><div><b>Khalil Khan</b><span>Shop Owner — ShopPanel POS</span></div></div></div><div class="m-card"><p>“The Discord bot runs my whole server — moderation, tickets and levels. Clean code, fast delivery and support whenever I message. Highly recommended.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">R</div><div><b>Rafay</b><span>Discord Community Owner</span></div></div></div><div class="m-card"><p>“My business website looks premium on mobile and loads super fast. Customers now contact me directly on WhatsApp from the site. Worth every rupee.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">T</div><div><b>Tufail</b><span>Business Website Client</span></div></div></div><div class="m-card"><p>“Dashboard, staff roles and reports are exactly what our store needed. Muhammad Atif understood the work quickly and delivered before the deadline.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">ZK</div><div><b>Zia Khan</b><span>Store Manager</span></div></div></div><div class="m-card"><p>“Got a custom bot plus a server website. Everything is connected, stable and easy to manage. This agency knows gaming communities inside out.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">AR</div><div><b>Ahmed Raza</b><span>Gaming Server Owner</span></div></div></div><div class="m-card"><p>“Professional communication from day one. The web app was delivered clean, tested and ready to use. I will definitely work with Lashari Gamer Studio again.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">UT</div><div><b>Usman Tariq</b><span>E-commerce Seller</span></div></div></div></div></div>
+  <div class="marquee"><div class="marquee-track"><div class="m-card"><p>“My shop billing, stock and udhaar khata are all in one panel now. Sales are faster and I can see profit and cash clearly every day. Best POS work I have seen.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">KK</div><div><b>Khalil Khan</b><span>Shop Owner — ShopPanel POS</span></div></div></div><div class="m-card"><p>“The Discord bot runs my whole server — moderation, tickets and levels. Clean code, fast delivery and support whenever I message. Highly recommended.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">R</div><div><b>Rafay</b><span>Discord Community Owner</span></div></div></div><div class="m-card"><p>“My business website looks premium on mobile and loads super fast. Customers now contact me directly on WhatsApp from the site. Worth every rupee.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">T</div><div><b>Tufail</b><span>Business Website Client</span></div></div></div><div class="m-card"><p>“Dashboard, staff roles and reports are exactly what our store needed. Muhammad Atif understood the work quickly and delivered before the deadline.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">ZK</div><div><b>Zia Khan</b><span>Store Manager</span></div></div></div><div class="m-card"><p>“Got a custom bot plus a server website. Everything is connected, stable and easy to manage. This agency knows gaming communities inside out.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">AR</div><div><b>Ahmed Raza</b><span>Gaming Server Owner</span></div></div></div><div class="m-card"><p>“Professional communication from day one. The web app was delivered clean, tested and ready to use. I will definitely work with LashariGamer again.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">UT</div><div><b>Usman Tariq</b><span>E-commerce Seller</span></div></div></div><div class="m-card"><p>“My shop billing, stock and udhaar khata are all in one panel now. Sales are faster and I can see profit and cash clearly every day. Best POS work I have seen.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">KK</div><div><b>Khalil Khan</b><span>Shop Owner — ShopPanel POS</span></div></div></div><div class="m-card"><p>“The Discord bot runs my whole server — moderation, tickets and levels. Clean code, fast delivery and support whenever I message. Highly recommended.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">R</div><div><b>Rafay</b><span>Discord Community Owner</span></div></div></div><div class="m-card"><p>“My business website looks premium on mobile and loads super fast. Customers now contact me directly on WhatsApp from the site. Worth every rupee.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">T</div><div><b>Tufail</b><span>Business Website Client</span></div></div></div><div class="m-card"><p>“Dashboard, staff roles and reports are exactly what our store needed. Muhammad Atif understood the work quickly and delivered before the deadline.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">ZK</div><div><b>Zia Khan</b><span>Store Manager</span></div></div></div><div class="m-card"><p>“Got a custom bot plus a server website. Everything is connected, stable and easy to manage. This agency knows gaming communities inside out.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">AR</div><div><b>Ahmed Raza</b><span>Gaming Server Owner</span></div></div></div><div class="m-card"><p>“Professional communication from day one. The web app was delivered clean, tested and ready to use. I will definitely work with LashariGamer again.”</p><div class="stars">★★★★★</div><div class="m-who"><div class="avatar">UT</div><div><b>Usman Tariq</b><span>E-commerce Seller</span></div></div></div></div></div>
 </section>
 
 <section id="services">
@@ -235,7 +253,7 @@ body::before{background:
     <div class="card proj reveal"><img class="card-img" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><span class="tag">POS SYSTEM · WEB APP</span><h3>ShopPanel POS</h3>
       <p>A complete multi-shop Point of Sale platform: shopkeeper panels, staff roles, billing, udhaar khata, inventory, expiry alerts, supplier purchases and reports.</p>
       <a class="link" href="https://shoppanel-pos.pages.dev/" target="_blank" rel="noopener">Open live project →</a></div>
-    <div class="card proj reveal"><img class="card-img" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><span class="tag">AGENCY WEBSITE</span><h3>Lashari Gamer Studio</h3>
+    <div class="card proj reveal"><img class="card-img" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><span class="tag">AGENCY WEBSITE</span><h3>LashariGamer</h3>
       <p>Our own agency website — services, skills, projects and direct WhatsApp contact in one fast page.</p>
       <a class="link" href="https://lasharigamer.com/" target="_blank" rel="noopener">lasharigamer.com →</a></div>
     <div class="card proj reveal"><img class="card-img" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><span class="tag">DISCORD BOTS</span><h3>Custom Discord Bots</h3>
@@ -249,7 +267,7 @@ body::before{background:
 
 <section id="about">
   <div class="kicker">// ABOUT THE AGENCY</div><h2>Run by Muhammad Atif</h2>
-  <p class="sub">Lashari Gamer Studio is led by Muhammad Atif, a developer from Pakistan working across web development, Discord bots and custom software. Every project follows one rule: it has to work in the real world — real users, real traffic, real deadlines. Clear communication, honest timelines and support after delivery.</p>
+  <p class="sub">LashariGamer is led by Muhammad Atif, a developer from Pakistan working across web development, Discord bots and custom software. Every project follows one rule: it has to work in the real world — real users, real traffic, real deadlines. Clear communication, honest timelines and support after delivery.</p>
   <img class="about-img" src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1600&auto=format&fit=crop" alt="Our workspace" loading="lazy">
   <div class="stats">
     <div class="card stat reveal"><b>Web + Bots</b><span>Core services</span></div>
@@ -273,14 +291,14 @@ body::before{background:
 </section>
 
 <footer>
-  © 2026 Lashari Gamer Studio · Muhammad Atif · Web, Discord Bot &amp; Software Development<br>
+  © 2026 LashariGamer · Muhammad Atif · Web, Discord Bot &amp; Software Development<br>
   <a href="https://github.com/atifqmi-max" target="_blank" rel="noopener">GitHub</a> ·
   <a href="https://discord.gg/XMknNeNrX3" target="_blank" rel="noopener">Discord</a> ·
   <a href="https://www.instagram.com/lasharigamerofficial/" target="_blank" rel="noopener">Instagram</a> ·
   <a href="https://www.youtube.com/@lasharigamerofficial" target="_blank" rel="noopener">YouTube</a>
 </footer>
 </div>
-<a class="wa-float" href="#contact" target="_blank" rel="noopener">💬 WhatsApp</a>
+<a class="wa-float" href="#contact" target="_blank" rel="noopener"><span class="wa-ico">💬</span> WhatsApp</a>
 <script>
 const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),i*90);io.unobserve(e.target);}}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
