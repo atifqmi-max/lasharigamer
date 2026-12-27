@@ -158,12 +158,6 @@ body::before{background:
 @keyframes waWiggle{0%,100%{transform:rotate(0)}8%{transform:rotate(-14deg)}16%{transform:rotate(12deg)}24%{transform:rotate(-8deg)}32%{transform:rotate(0)}}
 .wa-float:hover{transform:translateY(-4px) scale(1.05)}
 
-.animated-logo{position:relative;overflow:hidden;border-radius:14px;margin-bottom:16px;border:1px solid rgba(255,255,255,.18)}
-.animated-logo img{width:100%;height:210px;object-fit:cover;display:block;animation:logoFloat 4.5s ease-in-out infinite,logoGlow 3s ease-in-out infinite}
-.animated-logo::after{content:"";position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.30) 50%,transparent 62%);transform:translateX(-130%);animation:logoShine 3.6s ease-in-out infinite;pointer-events:none}
-@keyframes logoFloat{0%,100%{transform:scale(1.02) translateY(0)}50%{transform:scale(1.06) translateY(-5px)}}
-@keyframes logoGlow{0%,100%{filter:drop-shadow(0 0 6px rgba(34,211,238,.35)) brightness(1)}50%{filter:drop-shadow(0 0 20px rgba(52,211,153,.7)) brightness(1.12)}}
-@keyframes logoShine{0%{transform:translateX(-130%)}45%,100%{transform:translateX(130%)}}
 @media(max-width:640px){.hero-img{height:190px}.card-img{height:120px}}
 
 /* Animated WhatsApp button */
@@ -175,12 +169,6 @@ body::before{background:
 @keyframes waWiggle{0%,100%{transform:rotate(0)}8%{transform:rotate(-14deg)}16%{transform:rotate(12deg)}24%{transform:rotate(-8deg)}32%{transform:rotate(0)}}
 .wa-float:hover{transform:translateY(-4px) scale(1.05)}
 
-.animated-logo{position:relative;overflow:hidden;border-radius:14px;margin-bottom:16px;border:1px solid rgba(255,255,255,.18)}
-.animated-logo img{width:100%;height:210px;object-fit:cover;display:block;animation:logoFloat 4.5s ease-in-out infinite,logoGlow 3s ease-in-out infinite}
-.animated-logo::after{content:"";position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.30) 50%,transparent 62%);transform:translateX(-130%);animation:logoShine 3.6s ease-in-out infinite;pointer-events:none}
-@keyframes logoFloat{0%,100%{transform:scale(1.02) translateY(0)}50%{transform:scale(1.06) translateY(-5px)}}
-@keyframes logoGlow{0%,100%{filter:drop-shadow(0 0 6px rgba(34,211,238,.35)) brightness(1)}50%{filter:drop-shadow(0 0 20px rgba(52,211,153,.7)) brightness(1.12)}}
-@keyframes logoShine{0%{transform:translateX(-130%)}45%,100%{transform:translateX(130%)}}
 @media(max-width:640px){.hero{padding:44px 0 34px}.navlinks{gap:14px;font-size:14px}}
 </style>
 </head>
@@ -264,7 +252,7 @@ body::before{background:
   <div class="kicker">// OUR WORK</div><h2>Featured projects</h2>
   <p class="sub">Real products, live on the internet — open them and try them yourself.</p>
   <div class="grid">
-    <div class="card proj reveal"><div class="animated-logo"><img src="cloudvex-logo.webp" alt="CloudVex POS logo"></div><span class="tag">POS SYSTEM · WEB APP</span><h3>ShopPanel POS</h3>
+    <div class="card proj reveal"><img class="card-img" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><span class="tag">POS SYSTEM · WEB APP</span><h3>ShopPanel POS</h3>
       <p>A complete multi-shop Point of Sale platform: shopkeeper panels, staff roles, billing, udhaar khata, inventory, expiry alerts, supplier purchases and reports.</p>
       <a class="link" href="https://shoppanel-pos.pages.dev/" target="_blank" rel="noopener">Open live project →</a></div>
     <div class="card proj reveal"><img class="card-img" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><span class="tag">AGENCY WEBSITE</span><h3>LashariGamer</h3>
