@@ -59,7 +59,7 @@ footer{padding:34px 0 44px;color:var(--mut);text-align:center;font-size:14px;bor
 .rev-dots button{width:9px;height:9px;border-radius:50%;border:0;background:rgba(255,255,255,.25);cursor:pointer;padding:0}
 .rev-dots button.on{background:var(--acc);width:26px;border-radius:99px}
 
-.rev-marquee{position:relative;padding:44px 0 40px;margin:6px calc(50% - 50vw) 0;border-radius:0;overflow:hidden;background:linear-gradient(rgba(7,11,20,.72),rgba(7,11,20,.82)),url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1800&auto=format&fit=crop') center/cover}
+.rev-marquee{position:relative;padding:44px 0 40px;margin:6px calc(50% - 50vw) 0;border-radius:0;overflow:hidden;background:transparent}
 .rev-marquee h2{text-align:center}
 .rev-marquee .sub{text-align:center;margin:0 auto 8px}
 .drag-hint{text-align:center;color:#cbd5e1;font-size:12px;font-weight:800;letter-spacing:.22em;margin:14px 0 22px}
@@ -91,6 +91,26 @@ footer{padding:34px 0 44px;color:var(--mut);text-align:center;font-size:14px;bor
 .step::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:linear-gradient(90deg,var(--acc),var(--acc2));transform:scaleX(0);transform-origin:left;transition:transform .6s ease}
 .step:hover::after{transform:scaleX(1)}
 @media(prefers-reduced-motion:reduce){#services .icon{animation:none}.reveal{opacity:1;transform:none}}
+
+/* One unified animated background for the whole website */
+body{background:#060a13}
+body::before{content:"";position:fixed;inset:-20%;z-index:-2;background:
+ radial-gradient(620px 420px at 12% 8%,rgba(34,197,94,.34),transparent 62%),
+ radial-gradient(700px 460px at 88% 14%,rgba(56,189,248,.32),transparent 62%),
+ radial-gradient(640px 480px at 78% 82%,rgba(168,85,247,.28),transparent 62%),
+ radial-gradient(560px 420px at 16% 88%,rgba(34,197,94,.22),transparent 62%),
+ linear-gradient(160deg,#071018,#060a13 55%,#0a0f1e);
+ animation:bgDrift 26s ease-in-out infinite alternate}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+ background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+ background-size:54px 54px;
+ -webkit-mask-image:radial-gradient(ellipse 90% 70% at 50% 30%,#000 30%,transparent 100%);
+ mask-image:radial-gradient(ellipse 90% 70% at 50% 30%,#000 30%,transparent 100%)}
+@keyframes bgDrift{from{transform:translate3d(-2%,-1%,0) scale(1)}to{transform:translate3d(2%,2%,0) scale(1.06)}}
+.rev-marquee{background:transparent}
+.card,.step,.contact{background:rgba(255,255,255,.055);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+#services .card{background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.035))}
+@media(prefers-reduced-motion:reduce){body::before{animation:none}}
 @media(max-width:640px){.hero{padding:44px 0 34px}.navlinks{gap:14px;font-size:14px}}
 </style>
 </head>
