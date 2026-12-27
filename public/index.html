@@ -138,6 +138,17 @@ h1 .grad{background-size:220% auto;animation:gradMove 5s linear infinite}
 .badge{animation:floaty 4s ease-in-out infinite}
 section h2{background:linear-gradient(90deg,#fff,#cbd5e1);-webkit-background-clip:text;background-clip:text;color:transparent}
 @media(prefers-reduced-motion:reduce){.hero::before,.wa-float,.badge,h1 .grad{animation:none}}
+
+/* Image background + transparent glass everywhere */
+body::before{background:
+ linear-gradient(160deg,rgba(6,20,28,.78),rgba(8,12,30,.72) 55%,rgba(20,10,36,.78)),
+ url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1800&auto=format&fit=crop') center/cover fixed}
+.card,.step,.contact,.chip,.m-card{background:rgba(255,255,255,.08)}
+.card-img{width:100%;height:150px;object-fit:cover;border-radius:14px;margin-bottom:16px;border:1px solid rgba(255,255,255,.18);display:block}
+.proj .card-img{height:140px}
+.about-img{width:100%;height:260px;object-fit:cover;border-radius:20px;border:1px solid rgba(255,255,255,.18);margin-bottom:22px;display:block}
+.hero-img{width:min(920px,100%);height:300px;object-fit:cover;border-radius:22px;border:1px solid rgba(255,255,255,.2);margin:34px auto 0;display:block;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+@media(max-width:640px){.hero-img{height:190px}.card-img{height:120px}}
 @media(max-width:640px){.hero{padding:44px 0 34px}.navlinks{gap:14px;font-size:14px}}
 </style>
 </head>
@@ -161,6 +172,7 @@ section h2{background:linear-gradient(90deg,#fff,#cbd5e1);-webkit-background-cli
     <a class="btn" href="#contact" target="_blank" rel="noopener">💬 Start a project on WhatsApp</a>
     <a class="btn ghost" href="#projects">See our work</a>
   </div>
+<img class="hero-img" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1600&auto=format&fit=crop" alt="Lashari Gamer Studio team at work">
 </header>
 
 
@@ -178,16 +190,16 @@ section h2{background:linear-gradient(90deg,#fff,#cbd5e1);-webkit-background-cli
   <div class="kicker">// WHAT WE DO</div><h2>Services</h2>
   <p class="sub">Everything your business or community needs online — designed, built and delivered ready to use.</p>
   <div class="grid">
-    <div class="card reveal"><div class="icon">🌐</div><h3>Web Development</h3>
+    <div class="card reveal"><img class="card-img" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><div class="icon">🌐</div><h3>Web Development</h3>
       <p>Fast, modern websites and web apps that look sharp on every device.</p>
       <ul><li>Business &amp; portfolio websites</li><li>Web apps &amp; admin panels</li><li>Dashboards &amp; reports</li><li>Hosting &amp; deployment setup</li></ul></div>
-    <div class="card reveal"><div class="icon">🤖</div><h3>Discord Bot Development</h3>
+    <div class="card reveal"><img class="card-img" src="https://images.unsplash.com/photo-1614680376593-902f74cf0d41?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><div class="icon">🤖</div><h3>Discord Bot Development</h3>
       <p>Custom Discord bots that run your community while you sleep.</p>
       <ul><li>Moderation &amp; welcome systems</li><li>Economy, levels &amp; games</li><li>Tickets &amp; support systems</li><li>API &amp; website integrations</li></ul></div>
-    <div class="card reveal"><div class="icon">🛒</div><h3>POS &amp; Business Systems</h3>
+    <div class="card reveal"><img class="card-img" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><div class="icon">🛒</div><h3>POS &amp; Business Systems</h3>
       <p>Complete shop systems — billing, stock, staff and reports in one panel.</p>
       <ul><li>Point of Sale (POS) systems</li><li>Inventory &amp; customer credit (udhaar)</li><li>Staff roles &amp; activity history</li><li>Sales reports &amp; exports</li></ul></div>
-    <div class="card reveal"><div class="icon">⚙️</div><h3>Custom Software &amp; Tools</h3>
+    <div class="card reveal"><img class="card-img" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><div class="icon">⚙️</div><h3>Custom Software &amp; Tools</h3>
       <p>Automation and tools built exactly for your workflow.</p>
       <ul><li>Python automation &amp; scripts</li><li>C++ tools &amp; utilities</li><li>API integrations</li><li>Hosting, VPS &amp; server setup</li></ul></div>
   </div>
@@ -220,16 +232,16 @@ section h2{background:linear-gradient(90deg,#fff,#cbd5e1);-webkit-background-cli
   <div class="kicker">// OUR WORK</div><h2>Featured projects</h2>
   <p class="sub">Real products, live on the internet — open them and try them yourself.</p>
   <div class="grid">
-    <div class="card proj reveal"><span class="tag">POS SYSTEM · WEB APP</span><h3>ShopPanel POS</h3>
+    <div class="card proj reveal"><img class="card-img" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><span class="tag">POS SYSTEM · WEB APP</span><h3>ShopPanel POS</h3>
       <p>A complete multi-shop Point of Sale platform: shopkeeper panels, staff roles, billing, udhaar khata, inventory, expiry alerts, supplier purchases and reports.</p>
       <a class="link" href="https://shoppanel-pos.pages.dev/" target="_blank" rel="noopener">Open live project →</a></div>
-    <div class="card proj reveal"><span class="tag">AGENCY WEBSITE</span><h3>Lashari Gamer Studio</h3>
+    <div class="card proj reveal"><img class="card-img" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><span class="tag">AGENCY WEBSITE</span><h3>Lashari Gamer Studio</h3>
       <p>Our own agency website — services, skills, projects and direct WhatsApp contact in one fast page.</p>
       <a class="link" href="https://lasharigamer.com/" target="_blank" rel="noopener">lasharigamer.com →</a></div>
-    <div class="card proj reveal"><span class="tag">DISCORD BOTS</span><h3>Custom Discord Bots</h3>
+    <div class="card proj reveal"><img class="card-img" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><span class="tag">DISCORD BOTS</span><h3>Custom Discord Bots</h3>
       <p>Moderation, economy, ticket and automation bots for gaming and community servers, connected with websites and APIs.</p>
       <a class="link" href="#contact" target="_blank" rel="noopener">Order your bot →</a></div>
-    <div class="card proj reveal"><span class="tag">OPEN SOURCE</span><h3>GitHub — atifqmi-max</h3>
+    <div class="card proj reveal"><img class="card-img" src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?q=80&w=900&auto=format&fit=crop" alt="" loading="lazy"><span class="tag">OPEN SOURCE</span><h3>GitHub — atifqmi-max</h3>
       <p>Code, experiments and tools. Follow the work and see how we build.</p>
       <a class="link" href="https://github.com/atifqmi-max" target="_blank" rel="noopener">github.com/atifqmi-max →</a></div>
   </div>
@@ -238,6 +250,7 @@ section h2{background:linear-gradient(90deg,#fff,#cbd5e1);-webkit-background-cli
 <section id="about">
   <div class="kicker">// ABOUT THE AGENCY</div><h2>Run by Muhammad Atif</h2>
   <p class="sub">Lashari Gamer Studio is led by Muhammad Atif, a developer from Pakistan working across web development, Discord bots and custom software. Every project follows one rule: it has to work in the real world — real users, real traffic, real deadlines. Clear communication, honest timelines and support after delivery.</p>
+  <img class="about-img" src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1600&auto=format&fit=crop" alt="Our workspace" loading="lazy">
   <div class="stats">
     <div class="card stat reveal"><b>Web + Bots</b><span>Core services</span></div>
     <div class="card stat reveal"><b>5+</b><span>Languages &amp; stacks</span></div>
